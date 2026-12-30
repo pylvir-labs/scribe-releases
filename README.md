@@ -73,9 +73,8 @@ take the file for your system:
 | Linux, Fedora or openSUSE | `Scribe-<version>-1.x86_64.rpm` |
 | Linux, anything else | `Scribe_<version>_amd64.AppImage` |
 
-**0.7.0 is for Windows only, as 0.6.0 and 0.6.1 were.** On Linux or macOS, take
-[0.6.2](https://github.com/pylvir-labs/scribe-releases/releases/tag/v0.6.2), the newest release
-with files for your system.
+**The latest release has files for every system above.** Some earlier ones were for Windows only:
+0.6.0, 0.6.1, 0.7.0, 0.7.1 and 0.7.2.
 
 The `.msi` is the same Windows app, for those who deploy with Windows Installer. The two
 `.app.tar.gz` files are the macOS app without its disk image, and you do not need them.
@@ -102,8 +101,8 @@ not check: install a newer one by hand once.
 | System | Status |
 |---|---|
 | Windows | Installed and used by the author for every release |
-| Linux | Built for 0.6.2. The `.deb` was installed and started under Ubuntu on WSL2, and has had far less use than the Windows build |
-| macOS | Built for 0.6.2 and **never run on a Mac**. If it does not start for you, please say so |
+| Linux | Built for 0.8.0 and not run. The last one tried was 0.6.2: its `.deb` was installed and started under Ubuntu on WSL2 |
+| macOS | Built for 0.8.0 and **never run on a Mac**. If it does not start for you, please say so |
 
 ## What it needs, and what it does not do
 
