@@ -1,119 +1,178 @@
-# Scribe
+<p align="center">
+  <img src="assets/scribe.svg" alt="Scribe's icon, a white pen nib on blue" width="88">
+</p>
 
-**A writing app that reads what you write, on your own machine.**
+<h1 align="center">Scribe</h1>
 
-[![Latest release](https://img.shields.io/github/v/release/pylvir-labs/scribe-releases?label=latest%20release&color=2f6feb)](https://github.com/pylvir-labs/scribe-releases/releases/latest)
+<p align="center"><strong>Your words, at their best. Still your words.</strong></p>
 
-Scribe is a desktop app for fiction, scientific reports, email and presentations. As you type,
-it points at what could be clearer: a sentence that runs on, a word you lean on, a passive that
-hides who acted. Then it offers a fix and waits for you. No account, no subscription and no
-model needed: the checks run on your machine and your text stays there. AI help is there if you
-want it, through a model you run yourself.
+<p align="center">
+  A calm place to write novels, papers and everything in between.<br>
+  Scribe reads along, shows you what a good editor would circle, and leaves every decision to you.
+</p>
 
-**[Download the latest release](https://github.com/pylvir-labs/scribe-releases/releases/latest)**
-· [All releases](https://github.com/pylvir-labs/scribe-releases/releases)
-· [Report a problem](https://github.com/pylvir-labs/scribe-releases/issues/new)
+<p align="center">
+  <a href="https://github.com/pylvir-labs/scribe-releases/releases/latest"><img src="https://img.shields.io/badge/Download_Scribe-2f6feb?style=for-the-badge" alt="Download Scribe, free"></a>
+</p>
 
-## What it does
+<p align="center">
+  Windows · macOS · Linux &nbsp;|&nbsp; Free · No account · No subscription · Works offline
+</p>
 
-**It knows what you are writing.** Pick a mode, creative writing, scientific report, email,
-presentation or diagram, and the checks follow it. A novel is allowed its em dashes and its
-*certain*; a report is not.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/write-dark.png">
+    <img src="assets/write-light.png" alt="A chapter of a novel open in Scribe: the book's chapters on the left, the text in the middle, and on the right what Scribe noticed in it">
+  </picture>
+</p>
 
-**It points, and you decide.** Findings for clarity, style, repetition, fluency and phrasing
-that reads as machine-written, each with its reason. A fix shows as a change you read before
-you take it, and one Ctrl+Z undoes it. Mute a kind of finding, dismiss one, or add a word to
-your dictionary.
+## You can't see your own sentences any more. Scribe can.
 
-**It holds a whole book.** Chapters and parts in a folder you own, a Library of your books on
-shelves, and findings across the book: a sentence that repeats one from an earlier chapter, a
-word used more often than the book's length can carry.
+Third draft, chapter twelve. You have read it so often that your eye slides straight over the
+sentence that runs out of breath, the word you lean on in every scene, the line you already wrote
+nine chapters ago.
 
-**A paper comes out right.** Equations in LaTeX notation, figures and tables with numbered
-captions, cross-references, citations and a bibliography, typeset to PDF with
-[Typst](https://typst.app). A whole book compiles to one PDF with its title page and contents.
+Scribe notices, and tells you why it matters. It says nothing until you pause, so it never
+interrupts a thought.
 
-**The window gets out of the way.** A centred column at the width you choose, Markdown rendered
-as you type, and a quiet surface where the bars fade until you reach for them.
+## An editor who never takes the pen
 
-**AI only if you ask for it.** With [Ollama](https://ollama.com) on your machine, Scribe
-suggests the next words as you type, rewrites a selection in the tone you pick, and offers
-synonyms. Without it, everything above still works.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fix-dark.png">
+    <img src="assets/fix-light.png" alt="A suggested edit in Scribe: 'very slowly' struck out in the text with one word offered in its place, and the buttons Apply and Cancel" width="640">
+  </picture>
+</p>
 
-## Where your text goes
+Every suggestion is shown in your text before anything changes. Take it, or leave it. Changed your
+mind? One Ctrl+Z and it never happened. And when you broke the rule on purpose, tell Scribe once
+and it lets it go.
 
-```mermaid
-flowchart LR
-    T[Your text] --> C[Scribe's checks<br/>on your machine]
-    T --> G[Grammar and spelling<br/>Harper, on your machine]
-    T -. only if you set it up .-> O[Ollama<br/>on your machine]
-    T -. only if you give an address .-> L[LanguageTool<br/>on the server you choose]
-    C --> F[Findings]
-    G --> F
-    L --> F
-    O --> S[Suggestions and rewrites]
-```
+It also knows what you are writing. Tell it you are working on a novel and it gives your sentences
+room to wander. Tell it you are writing a report or an email and it reads with a stricter eye.
 
-Nothing leaves your machine unless you turn it on. LanguageTool is asked only when you run
-*Check grammar & spelling*. The thesaurus downloads its word list the first time you look a word
-up, and works offline after that. The update check is off until you turn it on, and sends the
-app's name and version, nothing about you or your writing.
+## Your whole book, in one place
 
-## Download
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/library-dark.png">
+    <img src="assets/library-light.png" alt="The Library in Scribe: books standing on two shelves, In progress and Finished, each with its own cover">
+  </picture>
+</p>
 
-From **[the latest release](https://github.com/pylvir-labs/scribe-releases/releases/latest)**,
-take the file for your system:
+Your books stand on your own shelves. Open one and its chapters are there: drag them into a new
+order, group them into parts, set a goal for the day and watch it fill.
 
-| Your system | File |
+Because Scribe has the whole book in view, it catches what you can't hold in your head: a sentence
+that echoes one from an earlier chapter, or a favourite word, which you can follow through every
+place you used it.
+
+## See it as a real book
+
+<p align="center">
+  <img src="assets/book-light.png" alt="A chapter in Scribe beside its typeset page, set as it will be printed">
+</p>
+
+Your pages are typeset beside you as you write, and the finished book is one click away: title
+page, contents, chapter openings and page numbers included. All 135 chapters of *Moby Dick* become
+a PDF in about half a second.[^1]
+
+## Papers that come out right
+
+<p align="center">
+  <img src="assets/paper-light.png" alt="A report in Scribe beside its preview, with a table and numbered equations">
+</p>
+
+Equations, figures, tables, citations and cross-references, numbered for you and kept in order
+when you move things around. Write the argument and let Scribe handle the layout.
+
+## What you write stays yours
+
+Scribe works on your computer, offline. There is no Scribe account and no Scribe server.
+Your draft is an ordinary file in a folder you chose: if you stop using Scribe tomorrow, every word
+is still there, and any text editor opens it.
+
+**And AI? Only if you want it.** Connect a model that runs on your own machine and Scribe can rework
+a clumsy sentence, change the tone of a passage or offer the word on the tip of your tongue, like
+the one in the picture above. It is there to improve what you wrote, not to write it for you.
+Without it, Scribe still shows you everything it notices, corrects your spelling and makes the
+simpler fixes.
+
+## Get Scribe
+
+<p align="center">
+  <a href="https://github.com/pylvir-labs/scribe-releases/releases/latest"><strong>Download the latest version</strong></a>
+</p>
+
+| Your computer | The file to take |
 |---|---|
-| Windows 10 or 11 | `Scribe_<version>_x64-setup.exe` |
-| macOS, Apple Silicon | `Scribe_<version>_aarch64.dmg` |
-| macOS, Intel | `Scribe_<version>_x64.dmg` |
-| Linux, Debian or Ubuntu | `Scribe_<version>_amd64.deb` |
-| Linux, Fedora or openSUSE | `Scribe-<version>-1.x86_64.rpm` |
-| Linux, anything else | `Scribe_<version>_amd64.AppImage` |
+| **Windows** 10 or 11 | `Scribe_…_x64-setup.exe` |
+| **Mac** with Apple Silicon (M1 or later) | `Scribe_…_aarch64.dmg` |
+| **Mac** with Intel | `Scribe_…_x64.dmg` |
+| **Linux**: Debian, Ubuntu | `Scribe_…_amd64.deb` |
+| **Linux**: Fedora, openSUSE | `Scribe-…-1.x86_64.rpm` |
+| **Linux**: any other | `Scribe_…_amd64.AppImage` |
 
-**The latest release has files for every system above.** Some earlier ones were for Windows only:
-0.6.0, 0.6.1, 0.7.0, 0.7.1 and 0.7.2.
+**Your computer will ask if you are sure the first time.** Scribe is made by a very small studio and
+its installers are not signed yet, so this is expected:
 
-The `.msi` is the same Windows app, for those who deploy with Windows Installer. The two
-`.app.tar.gz` files are the macOS app without its disk image, and you do not need them.
+- **Windows:** choose *More info*, then *Run anyway*.
+- **Mac:** open Scribe once, then go to *System Settings ▸ Privacy & Security* and choose *Open
+  Anyway*. On older versions of macOS, right-click Scribe and choose *Open*.
+- **Linux:** the AppImage needs permission to run: `chmod +x Scribe_*.AppImage`.
 
-### The first launch
+## Good to know
 
-The installers are not signed, so your system warns you the first time. That is expected.
+- **Scribe's checks are for English.** You can write in any language, but only English is checked.
+- **Windows is its home.** The author writes with it there, and every release is tried on it. The
+  Linux version has had little testing, and the Mac version has never been run on a Mac. If you
+  try either, [tell us how it went](https://github.com/pylvir-labs/scribe-releases/issues/new):
+  you would be a great help.
+- **AI is a separate, free install.** It runs through [Ollama](https://ollama.com), and a recent
+  computer helps.
 
-- **Windows:** on the SmartScreen notice, choose *More info*, then *Run anyway*.
-- **macOS:** right-click the app and choose *Open*, then confirm. Or, in a terminal:
-  `xattr -dr com.apple.quarantine /Applications/Scribe.app`
-- **Linux:** for the AppImage, `chmod +x Scribe_*.AppImage` and run it. The `.deb` and the
-  `.rpm` install like any other package.
+<details>
+<summary><strong>More answers</strong>: updates, privacy in detail, the other files</summary>
 
-### Updating
+<br>
 
-Download the newer installer and run it. Your documents stay where you saved them: Scribe keeps
-no copies of its own. Since 0.6.0, *Settings ▸ Updates* tells you when a newer version is out and
-opens this page; it never downloads or installs anything by itself. Version 0.5.1 and earlier do
-not check: install a newer one by hand once.
+**How do I update?** Download the new version and install it over the old one. Your writing is not
+touched. *Settings ▸ Updates* can tell you when a new version is out; it never installs anything by
+itself.
 
-## How well each system is tested
+**What exactly can leave my computer?** Your text, only if you ask for it:
 
-| System | Status |
-|---|---|
-| Windows | Installed and used by the author for every release |
-| Linux | Built for 0.8.0 and not run. The last one tried was 0.6.2: its `.deb` was installed and started under Ubuntu on WSL2 |
-| macOS | Built for 0.8.0 and **never run on a Mac**. If it does not start for you, please say so |
+- **Spelling and grammar** are checked on your computer by [Harper](https://writewithharper.com). If
+  you give Scribe the address of a [LanguageTool](https://languagetool.org) server, your text goes to
+  that server too when you run the check.
+- **AI** uses the model on your computer. You can choose to connect a cloud model with your own key;
+  what you ask it to rewrite is then sent to it.
 
-## What it needs, and what it does not do
+Three other things use the internet and send none of your writing: the thesaurus downloads its word
+list the first time you look a word up; the update check, off until you turn it on, asks GitHub for
+the latest version; and the preview fetches a picture if your text links to one on the web.
 
-- **Windows** needs the WebView2 runtime, which Windows 10 and 11 have with Edge.
-- **The checks and the grammar are for English.** Text in another language is not checked.
-- **The AI features need [Ollama](https://ollama.com)** and a model pulled into it. Scribe works
-  with a small model and rewrites better with a larger one.
-- **The installers are not signed** (see *The first launch*).
-- **The source is not public.** This repository holds the installers and the release notes.
+**The Mac says it can't open Scribe.** In a terminal:
+`xattr -dr com.apple.quarantine /Applications/Scribe.app`
 
-## Problems
+**What are the other files?** The `.msi` is the same Windows app, for companies that deploy with
+Windows Installer. The `.app.tar.gz` files are the Mac app without its disk image. Windows also needs
+WebView2, which comes with Edge.
 
-[Open an issue](https://github.com/pylvir-labs/scribe-releases/issues/new) and say which system
-you are on and which version you installed.
+**Is the source code here?** No. This repository holds the installers and the
+[notes of each release](https://github.com/pylvir-labs/scribe-releases/releases).
+
+</details>
+
+---
+
+<p align="center">
+  <strong>Open a blank page. Scribe will be reading.</strong><br>
+  <a href="https://github.com/pylvir-labs/scribe-releases/releases/latest">Download Scribe</a>
+  ·
+  <a href="https://github.com/pylvir-labs/scribe-releases/releases">What's new</a>
+  ·
+  <a href="https://github.com/pylvir-labs/scribe-releases/issues/new">Tell us what you think</a>
+</p>
+
+[^1]: 208,458 words, timed at 454 ms on an Intel i7-14700K in December 2026. A laptop will take longer.

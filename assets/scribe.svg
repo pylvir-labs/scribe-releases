@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="512" y1="64" x2="512" y2="960">
+      <stop offset="0" stop-color="#5b8df9"/>
+      <stop offset="1" stop-color="#2f5fcf"/>
+    </linearGradient>
+  </defs>
+  <!-- App tile -->
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <!-- Pen nib (white), with the vent hole + slit punched as bg-coloured cut-outs -->
+  <path d="M512 250 C 632 250 712 332 712 448 C 712 598 612 744 512 860
+           C 412 744 312 598 312 448 C 312 332 392 250 512 250 Z" fill="#ffffff"/>
+  <circle cx="512" cy="432" r="34" fill="url(#bg)"/>
+  <rect x="497" y="432" width="30" height="396" rx="15" fill="url(#bg)"/>
+</svg>
