@@ -4,11 +4,10 @@
 
 <h1 align="center">Scribe</h1>
 
-<p align="center"><strong>Your words, at their best. Still your words.</strong></p>
+<p align="center"><strong>Your words, at their best</strong></p>
 
 <p align="center">
-  A calm place to write novels, papers and everything in between.<br>
-  Scribe reads along, shows you what a good editor would circle, and leaves every decision to you.
+  A calm place to write novels, papers and everything in between.
 </p>
 
 <p align="center">
@@ -25,15 +24,6 @@
     <img src="assets/write-light.png" alt="A chapter of a novel open in Scribe: the book's chapters on the left, the text in the middle, and on the right what Scribe noticed in it">
   </picture>
 </p>
-
-## You can't see your own sentences any more. Scribe can.
-
-Third draft, chapter twelve. You have read it so often that your eye slides straight over the
-sentence that runs out of breath, the word you lean on in every scene, the line you already wrote
-nine chapters ago.
-
-Scribe notices, and tells you why it matters. It says nothing until you pause, so it never
-interrupts a thought.
 
 ## An editor who never takes the pen
 
